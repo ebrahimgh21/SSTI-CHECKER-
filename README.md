@@ -37,7 +37,7 @@ SSTI_CHECKER is a powerful GUI tool for detecting and exploiting Server-Side Tem
 
 ---
 
-🧪 How to Use
+## 🧪 How to Use
 
 Enter the target URL
 
@@ -51,7 +51,7 @@ Enter your command and click "Execute RCE"
 
 View the output
 
-📋 Example
+## 📋 Example
 
 URL: https://target.com/product?productId=1
 
@@ -61,7 +61,7 @@ Command: whoami
 
 Output: carlos
 
-⚠️ Disclaimer
+## ⚠️ Disclaimer
 
 This tool is for educational purposes and authorized penetration testing only. Unauthorized use on systems you do not own or have explicit permission to test is 
 
