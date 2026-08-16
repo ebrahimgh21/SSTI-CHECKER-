@@ -1,4 +1,4 @@
-# SSTI-CHECKER-
+# SSTI-CHECKER
 
 ## 📖 About
 
