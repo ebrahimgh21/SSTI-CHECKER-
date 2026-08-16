@@ -53,9 +53,11 @@ View the output
 
 ## 📋 Example
 
-URL: https://target.com/product?productId=1
+URL: https://target.com/product/template
 
 Parameter: template
+
+POST Data: csrf=TOKEN&template={PAYLOAD}&action=preview
 
 Command: whoami
 
