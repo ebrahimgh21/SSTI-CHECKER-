@@ -64,5 +64,4 @@ Output: carlos
 ## ⚠️ Disclaimer
 
 This tool is for educational purposes and authorized penetration testing only. Unauthorized use on systems you do not own or have explicit permission to test is 
-
 illegal.
